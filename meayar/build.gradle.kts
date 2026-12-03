@@ -66,12 +66,12 @@ afterEvaluate {
 
                 pom {
                     name.set("MEAYAR")
-                    description.set("Official Syrian Digital Design System (معيار) for Android Jetpack Compose")
-                    url.set("https://github.com/Devlomi/meayar-visual-identity")
+                    description.set("A unified, accessible Jetpack Compose design system inspired by the Syrian visual identity.")
+                    url.set("https://meayar.sy")
                     licenses {
                         license {
-                            name.set("The Apache License, Version 2.0")
-                            url.set("http://www.apache.org/licenses/LICENSE-2.0.txt")
+                            name.set("The MIT License")
+                            url.set("https://opensource.org/licenses/MIT")
                         }
                     }
                     developers {
@@ -81,9 +81,9 @@ afterEvaluate {
                         }
                     }
                     scm {
-                        connection.set("scm:git:git://github.com/Devlomi/meayar-visual-identity.git")
-                        developerConnection.set("scm:git:ssh://github.com/Devlomi/meayar-visual-identity.git")
-                        url.set("https://github.com/Devlomi/meayar-visual-identity")
+                        connection.set("scm:git:git://github.com/3llomi/MeayarAndroid.git")
+                        developerConnection.set("scm:git:ssh://github.com/3llomi/MeayarAndroid.git")
+                        url.set("https://github.com/3llomi/MeayarAndroid")
                     }
                 }
             }
